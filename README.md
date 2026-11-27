@@ -20,7 +20,7 @@ recursos disponíveis.
 
 ## Estrutura do projeto
 
-Front-End: Angular
-Back-End: Java Spring boot
-Banco de Dados: PostegreSQL
-Autenticação/Autorização: Autenticação baseada em JWT, com controle de acesso às funcionalidades do sistema.
+Front-End: Angular <br>
+Back-End: Java Spring boot <br>
+Banco de Dados: PostegreSQL <br>
+Autenticação/Autorização: Autenticação baseada em JWT, com controle de acesso às funcionalidades do sistema. <br>
